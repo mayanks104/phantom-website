@@ -1,0 +1,27 @@
+{
+  "name": "Phantom",
+  "short_name": "Phantom",
+  "description": "Consultancy for product, Meta and Google ads, automation and AI agents.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#0E1B21",
+  "theme_color": "#0E1B21",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
